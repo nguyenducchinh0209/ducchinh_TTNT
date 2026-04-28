@@ -1,0 +1,6 @@
+Transaction ID,Date,Customer ID,Gender,Age,Product Category,Quantity,Price per Unit,Total Amount
+1,44927,CUST001,Male,34,Electronics,2,500,1000
+2,44928,CUST002,Female,26,Clothing,1,100,100
+3,44929,CUST003,Male,50,Electronics,1,300,300
+4,44930,CUST004,Female,37,Beauty,3,50,150
+5,44931,CUST005,Male,21,Clothing,2,150,300
